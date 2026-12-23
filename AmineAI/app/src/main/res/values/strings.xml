@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Amine AI</string>
+    <string name="amine_accessibility_description">يقرأ النص الظاهر ويلتقط الشاشة وينقر على عنصر تختاره أنت داخل Amine AI. لا يعمل إلا بعد تفعيله يدوياً.</string>
+</resources>

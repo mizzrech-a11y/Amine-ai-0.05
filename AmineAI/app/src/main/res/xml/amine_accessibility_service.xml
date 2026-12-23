@@ -5,4 +5,4 @@
     android:notificationTimeout="100"
     android:canRetrieveWindowContent="true"
     android:canTakeScreenshot="true"
-    android:description="يقرأ النص الظاهر ويلتقط الشاشة وينقر على عنصر تختاره أنت داخل Amine AI. لا يعمل إلا بعد تفعيله يدوياً." />
+    android:description="@string/amine_accessibility_description" />
